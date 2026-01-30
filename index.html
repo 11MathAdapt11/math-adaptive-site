@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MathAdapt | Class 10 NCERT Maths Adaptive Practice</title>
+  <meta name="description" content="MathAdapt is a free adaptive learning website for Class 10 NCERT Maths. Practice MCQs that adjust difficulty based on your performance.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>✨ MathAdapt ✨</h1>
+    <p>Adaptive Class 10 Maths — Level Up Your Skills!</p>
+    <div id="user-info"></div>
+    <div id="points">Points: 0</div>
+  </header>
+
+  <main>
+    <div id="login-section">
+      <button class="glow-btn" onclick="login()">Login with Google</button>
+    </div>
+
+    <div id="quiz-section" style="display:none;">
+      <div id="question-container">
+        <h2 id="question-text"></h2>
+        <div id="options-container"></div>
+      </div>
+      <button id="next-btn" class="glow-btn" onclick="nextQuestion()" style="display:none;">Next</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Created by Shreyansh Saklani | © 2026 MathAdapt</p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
